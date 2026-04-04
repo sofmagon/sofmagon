@@ -25,7 +25,7 @@
 
 <h3 align="left">Currently learning:</h3>
 
-![PHP](https://img.shields.io/badge/PHP-777BB4.svg?style=for-the-badge&logo=PHP&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SEO](https://img.shields.io/badge/seo-black.svg?style=for-the-badge&logo=sellfy&logoColor=white) ![Semrush](https://img.shields.io/badge/Semrush-FF642D.svg?style=for-the-badge&logo=Semrush&logoColor=white) ![And More](https://img.shields.io/badge/And More about Digital Marketing-C60D0D.svg?style=for-the-badge&logo=&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4.svg?style=for-the-badge&logo=PHP&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SEO](https://img.shields.io/badge/seo-black.svg?style=for-the-badge&logo=sellfy&logoColor=white) ![Semrush](https://img.shields.io/badge/Semrush-FF642D.svg?style=for-the-badge&logo=Semrush&logoColor=white) ![And More](https://img.shields.io/badge/And_More_about_Digital_Marketing-C60D0D.svg?style=for-the-badge&logo=&logoColor=white)
 <hr>
 
 <h3>As a Front-end Developer, I've worked with these technologies and tools:</h3>
