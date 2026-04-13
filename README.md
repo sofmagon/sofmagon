@@ -2,12 +2,7 @@
 
 ![Header](https://i.ibb.co/j9BvmbFX/github-header-banner.png)
 
-<h1 align="center">Hi there! I'm Sofy Martinelli 🇲🇽</h1>
-<h2 align="center">WordPress & Front-end Developer</h2>
-
 <img align="right" alt="Coding" width="300" src="https://i.ibb.co/P52b5b9/octocat-laptop.png" />
-
-<h3 align="left">A little bit about me:</h3>
 
 <h4 align="left">Front-end Developer since 2020, focused on building high-converting landing pages and contributing to large-scale SaaS platforms through APIs and modular architectures.</h4>
 
